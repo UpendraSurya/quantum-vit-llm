@@ -24,6 +24,7 @@ data/
 results/*.png
 results/*.html
 results/*.csv
+!results/.gitkeep
 
 # OS
 .DS_Store
